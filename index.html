@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H2C</title>
+    
+    <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/compiler/bootstrap.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/compiler/style.css">
+</head>
+<body>
+    <!--NavBar-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark bg-gradient">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand">
+                <img src="./img/logo-fundo.png" alt="Logo" width="75" height="75" class="d-inline-block align-text-top">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarH2C">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarH2C">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" aria-current="page">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#ch_projetos_realizados" class="nav-link">Projetos Realizados</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#ch_cafe_cimena" class="nav-link">Café Cinema</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#modal_sobre_nos">Sobre Nós</a>
+                    </li>
+                </ul>
+
+                <ul class="navbar-nav al-auto">
+                    <li class="nav-item">
+                        <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank" class="nav-link">Instagram</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" target="_blank" class="nav-link">Facebook</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="https://www.youtube.com/@Caf%C3%A9CinemaProdutora" target="_blank" class="nav-link">YouTube</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--Carousel-->
+    <div id="carouselSite" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselSite" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselSite" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselSite" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="./img/slide/slide_04.jpg" alt="Imagem 01" class="d-block w-100">
+                <div class="carousel-caption d-none d-md-block">
+                    <!--<h1>Natal Solidário no Morro do Lixão</h1>
+                    <p class="lead">Com o apoio dos amigos e parceiros, foi realizada a entrega de brinquedos para as crianças da região</p>-->
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/slide/slide_02.jpg" alt="Imagem 02" class="d-block w-100">
+                <div class="carousel-caption d-none d-md-block">
+                    <!--<h1>Natal Solidário no Morro do Lixão</h1>
+                    <p class="lead">Com o apoio dos amigos e parceiros, foi realizada a entrega de brinquedos para as crianças da região</p>-->
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/slide/slide_03.jpg" alt="Imagem 03" class="d-block w-100">
+                <div class="carousel-caption d-none d-md-block">
+                    <!--<h1>Natal Solidário no Morro do Lixão</h1>
+                    <p class="lead">Com o apoio dos amigos e parceiros, foi realizada a entrega de brinquedos para as crianças da região</p>-->
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselSite" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselSite" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    
+    <!--Cards Titulo-->
+    <div class="container">
+        <div class="row">
+            <div class="col text-center my-2">
+                <h1 class="display" id="ch_projetos_realizados">ASSOCIAÇÃO BRASILEIRA DE HIP HOP E A COMUNIDADE</h1>
+                <p>Lado a lado com a comunidade</p>
+            </div>
+        </div>
+        <!--Cards-->
+        <div class="row mb-5">
+
+            <!--CARD 01-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/01_arte_caps/arte_caps.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">ARTE, INCLUSÃO E CORES!</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Que alegria ver a união e a criatividade florescerem em Porto Nacional!</h6>
+                        <p class="card-text">Projeto da Associação Brasileira de Hip Hop e a Comunidade juntamente com os alunos do CAPS</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal01">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 02-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/02_rap_madrugada/rap_madrugada.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">RAP NA MADRUGADA</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">O grupo de Rap "Verbo", participou do "Rap na Madrugada" em Palmas.</h6>
+                        <p class="card-text">Uma iniciativa que busca levar mensagens de esperança e transformação para dependentes químicos</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal02">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 03-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/03_dia_literatura/dia_literatura.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">DIA DA LITERATURA</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">H2C marca presença no Dia da Literatura da Escola Carmênia Matos Maia</h6>
+                        <p class="card-text">O evento, que teve como objetivo incentivar a leitura e a produção literária entre os alunos</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal03">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!--CARD 04-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/04_oficina_atores/oficina_atores.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">OFICINA DE ATORES</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Projeto Café Cinema deu passo importante na produção de seu novo filme.</h6>
+                        <p class="card-text">A iniciativa visa aprimorar as habilidades dos participantes para os desafios da cinematográfica.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal04">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 05-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/05_ritmo_resitencia/ritmo_resistencia.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">RITMO E RESISTÊNCIA</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">A Associação Brasileira de Hip Hop e a comunidade participaram do</h6>
+                        <p class="card-text">Documentário "Ritmo e Resistência", que retrata a história e a cultura do hip hop no estado.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal05">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!--CARD 06-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/06_natal_solidario/natal_solidario.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">NATAL SOLIDÁRIO 2024</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade participou de</h6>
+                        <p class="card-text">Um momento inesquecível de solidariedade e amor, O projeto social Natal Solidário no Morro da Água Fria</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal06">Confira Mais</button>
+                    </div>
+                </div>
+            </div>  
+            
+            <!--CARD 07-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/07_escola_prata/escola_prata.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">CINEMA ESCOLA PRATA</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade participou de</h6>
+                        <p class="card-text">Um momento inesquecível na escola do assentamento Prata, municipio de Porto Nacional - TO</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal07">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 08-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/08_apresentacao_documentario/apresentacao_documentario.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">A FEBRE DO RÁDIO</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade participou de</h6>
+                        <p class="card-text">Um momento na Escola Estadual Carmênia Matos Maia na apresentação especial do documentário "A Febre do Rádio"</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal08">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 09-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/09_apresentacao_efa/apresentacao_efa.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">APRESENTAÇÃO EFA</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade participou de</h6>
+                        <p class="card-text">Uma apresentação especial durante a semana da cultura na Escola Familia Agrícola destinada aos alunos da instituição.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal09">Confira Mais</button>
+                    </div>
+                </div>
+            </div> 
+
+            <!--CARD 010-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/10_elizangela_dantas/elizangela_dantas.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">PALESTRA SOBRE CINEMA</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade participou de</h6>
+                        <p class="card-text">Um evento para a formação e aprendizado da comunidade local com a palestrante Elisangela Dantas.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal010">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 011-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/11_aulas_bale/bale_adulto.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">AULAS DE BALÉ</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade apresenta em</h6>
+                        <p class="card-text">Parceria com a comunidade local, apresenta um projeto inovador e inspirador: aulas de balé para adultos.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal_011">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 012-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/12_oficina_comunidade/oficina_comunidade.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">OFICINA NA COMUNIDADE</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade realizou uma</h6>
+                        <p class="card-text">Oficina de Grafite e de Cinema para crianças, jovens e adultos moradores do setor do Parque Liberdade.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal012">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 013-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/13_h2c_capoeira/h2c_capoeira.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">H2C APOIO A CAPOEIRA</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade expressa</h6>
+                        <p class="card-text">Seu apoio incondicional à capoeira, uma manifestação cultural afro-brasileira de valor inestimável para nosso pais.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal013">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 014-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/14_palestra_escola_carmenia/palestra_escola_carmenia_01.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">PALESTRA NA ESCOLA</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade realizou uma</h6>
+                        <p class="card-text">Palestra na Escola Estadual Carmênia Matos Maia, apresentando uma amostra sobre a cultura hip hop aos alunos.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal014">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--CARD 015-->
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <div class="card text-center">
+                    <img src="./img/card/15_palestra_granol/palestra_granol_01.png" alt="" class="card-img-top">
+                    <div class="card-body">
+                        <h4 class="card-title">PALESTRA NA GRANOL</h4> 
+                        <h6 class="card-subtitle mb-2 text-muted">Associação Brasileira de Hip Hop e a Comunidade realizou uma</h6>
+                        <p class="card-text">Palestra a convite da empresa Granol (atual Cargill), apresentando uma amostra sobre a cultura hip hop aos funcionários.</p>
+                        <button type="button" href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal015">Confira Mais</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--MODAL-->
+    <!--MODAL 01-->
+    <div class="modal fade" id="modal01" tabindex="-1" aria-labelledly="modal011" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal011">ARTE, INCLUSÃO E CORES!</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/01_arte_caps/arte_caps_01.png" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/01_arte_caps/arte_caps_02.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                    
+                    <p>Foi realizado um lindo projeto incrível de Pintura de Desenhos com os usuários do CAPS de Porto Nacional, transformando muros e sorrisos!</p>
+                    <p>Essa ação só foi possível graças à parceria poderosa entre o CAPS, a Associação Brasileira de Hip Hop e a Comunidade, sob a direção inspiradora de Miki Célio.</p>
+                    <p>A arte é uma ferramenta poderosa de terapia, expressão e inclusão. Nossos artistas deram um show, mostrando que a criatividade não tem limites!</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 02-->
+    <div class="modal fade" id="modal02" tabindex="-1" aria-labelledly="modal022" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal022">RAP NA MADRUGADA</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/02_rap_madrugada/rap_madrugada_01.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                        <p>O grupo de Rap "Verbo", participou do evento "Rap na Madrugada" em Palmas, uma iniciativa que busca levar mensagens de esperança e transformação para dependentes químicos que vivem nas ruas da cidade. O evento, que teve início às 23h e se estendeu até as 3h da manhã, transformou a avenida em um palco de conscientização e reflexão.</p>
+                        <p>A participação do grupo "Verbo" no "Rap na Madrugada"que teve também a participação do Mc de Cristo, Tirocinio, Rima Profética, Hélio Rdv e outros demonstraram o poder da música como ferramenta de transformação social. As letras das músicas, carregadas de mensagens de superação e esperança, ecoaram pela madrugada, chamando a atenção dos dependentes químicos e oferecendo um momento de reflexão sobre suas vidas. Além da apresentação musical, foi oferecido um jantar e apoio e orientação aos presentes.</p>
+                        <p>A ação do grupo "Verbo", da Associação Brasileira de Hip Hop e da comunidade, demonstra o compromisso em levar a cultura hip hop para diferentes espaços e públicos, como forma de promover a conscientização social, a transformação de vidas e o empoderamento de pessoas em situação de vulnerabilidade.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 03-->
+    <div class="modal fade" id="modal03" tabindex="-1" aria-labelledly="modal033" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal033">DIA DA LITERATURA</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/03_dia_literatura/dia_literatura_01.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                    <p>A Associação Brasileira de Hip Hop e a Comunidade (H2C) participou ativamente do evento "Dia da Literatura" na Escola Estadual Carmênia Matos Maia. O evento, que teve como objetivo incentivar a leitura e a produção literária entre os alunos, contou com a presença de representantes da H2C, que apoiaram o projeto e compartilharam suas experiências com os estudantes.</p>
+                    <h6>Presença inspiradora</h6>
+                    <p>Gilma Ferreira, Wesley Rocha e Miki Célio, membros da H2C, marcaram presença no evento, demonstrando o compromisso da associação com a promoção da cultura e da educação. A participação da Hip Hop e a Comunidade no "Dia da Literatura" é um exemplo de como diferentes formas de expressão artística podem se unir para enriquecer o universo literário e cultural dos jovens.</p>
+                    <h6>Hip Hop e Literatura: uma conexão poderosa</h6>
+                    <p>A participação da H2C no evento ressalta a conexão entre o Hip Hop e a Literatura. Ambos compartilham elementos como a poesia, a narrativa e a expressão de ideias e sentimentos. Ao participar do "Dia da Literatura", a H2C demonstra que o Hip Hop pode ser uma ferramenta poderosa para incentivar a leitura, a escrita e a criatividade entre os jovens.</p>
+                    <h6>Um futuro promissor</h6>
+                    <p>Acreditamos que a participação da H2C no "Dia da Literatura" da Escola Estadual Carmênia Matos Maia é um passo importante para a construção de um futuro promissor para a cultura e a educação no Brasil. Ao conectar o Hip Hop e a Literatura, a H2C e a escola Carmênia Matos Maia estão abrindo portas para novas formas de expressão e incentivando os jovens a desenvolverem suas habilidades e paixões.</p>
+                    <h6>Conclusão</h6>
+                    <p>A participação da Associação Brasileira de Hip Hop e a Comunidade no "Dia da Literatura" da Escola Estadual Carmênia Matos Maia é um exemplo inspirador de como a cultura e a educação podem se unir para transformar a vida dos jovens. Ao apoiar projetos como este, a H2C reafirma seu compromisso com a construção de um futuro mais justo e igualitário para todos.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 04-->
+    <div class="modal fade" id="modal04" tabindex="-1" aria-labelledly="modal044" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal044">OFICINA DE ATORES</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/04_oficina_atores/oficina_atores_01.png" class="img-fluid" alt="...">
+                        </div>
+                        <p>
+                            O Projeto Café Cinema deu um passo importante na produção de seu novo filme, promovendo uma oficina de preparação de atores sob a tutela do renomado professor Wesley Rocha. A iniciativa visa aprimorar as habilidades dos participantes, preparando-os para os desafios da atuação cinematográfica.
+                        </p>
+                        <p>
+                            A oficina, que atraiu atores de diversas experiências, ofereceu um mergulho profundo nas técnicas de interpretação, exploração de personagens e construção de cenas. Sob a orientação de Wesley Rocha, os participantes puderam expandir seus conhecimentos e aprimorar suas ferramentas de atuação.
+                        </p>
+                        <p>
+                            O Projeto Café Cinema, conhecido por sua dedicação à produção de filmes de qualidade e pela valorização do talento local, demonstra mais uma vez seu compromisso com a excelência. A oficina de preparação de atores é um investimento no potencial dos participantes e na qualidade do filme que está por vir.
+                        </p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 05-->
+    <div class="modal fade" id="modal05" tabindex="-1" aria-labelledly="modal055" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal055">Ritmo e Resistência: Documentário sobre o Hip Hop no Tocantins</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/05_ritmo_resitencia/ritmo_resistencia_01.png" class="img-fluid" alt="...">
+                        </div>
+                        <p>
+                            A Associação Brasileira de Hip Hop e a comunidade participaram do documentário "Ritmo e Resistência", que retrata a história e a cultura do hip hop no estado. O filme conta com a participação de diversos artistas e personalidades do cenário hip hop tocantinense, incluindo os rappers Emily Vitória e Miki Célio, ambos da H2C de Porto Nacional.
+                        </p>
+                        <h6>Em busca de suas raízes</h6>
+                        <p>
+                            "Ritmo e Resistência" é uma produção que busca dar voz aos artistas e à comunidade que constroem o hip hop no Tocantins. O documentário aborda as dificuldades enfrentadas pelos artistas, a importância da cultura hip hop como forma de expressão e resistência, e o impacto do movimento na vida dos jovens.
+                        </p>
+                        <h6>Emily Vitória: uma voz feminina no rap tocantinense</h6>
+                        <p>
+                            A rapper Emily Vitória, de Porto Nacional, é uma das participantes do documentário. Em sua entrevista, ela fala sobre sua trajetória no rap, os desafios de ser uma mulher no movimento e a importância de sua música como forma de empoderamento feminino.
+                        </p>
+                        <h6>Miki Célio: a força do rap de periferia</h6>
+                        <p>
+                            O rapper Miki Célio, também de Porto Nacional, compartilha sua experiência com o rap de periferia. Ele relata como o hip hop o ajudou a superar as dificuldades e a encontrar seu caminho na vida. Miki Célio também destaca a importância do rap como ferramenta de transformação social.
+                        </p>
+                        <h6>Um legado para as futuras gerações</h6>
+                        <p>
+                            "Ritmo e Resistência" é um documento importante para a história do hip hop no Tocantins. O filme preserva a memória dos artistas e da comunidade, e contribui para a construção de um legado para as futuras gerações de rappers e amantes da cultura hip hop.
+                        </p>
+                        <h6>Onde assistir</h6>
+                        <p>O documentário "Ritmo e Resistência" está disponivel no YouTube.</p>
+                        <p class="text-center">
+                            <iframe width="400" height="315" src="https://www.youtube.com/embed/ylf_7fNWHjY?si=USfoaQuVIp2Uvm5_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </p>
+                        <p class="text-center">
+                            <a class="link-opacity-100" href="https://www.youtube.com/watch?v=ylf_7fNWHjY" target="_blank">Documentário Ritmo & Resistencia - A Saga do Hip Hop do Tocantins - Palmas</a>
+                        </p>
+                        <p class="text-center">
+                            <iframe width="400" height="315" src="https://www.youtube.com/embed/kyLM-HnLa48?si=toJcjkPrysh2olw7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </p>
+                        <p class="text-center">
+                            <a class="link-opacity-100" href="https://www.youtube.com/watch?v=kyLM-HnLa48" target="_blank">Documentário Ritmo & Resistência - A Saga do Hip Hop no Tocantins</a>
+                        </p>
+                        <h6>Ficha Técnica</h6>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><b>Título: </b>Ritmo e Resistência: Documentário sobre o hip hop no estado do Tocantins</li>
+                            <li class="list-group-item"><b>Direção: </b>Markim Dazantigas</li>
+                            <li class="list-group-item"><b>Produção: </b>Markim Dazantigas</li>
+                            <li class="list-group-item"><b>Ano de Lançamento: </b>2025</li>
+                        </ul>
+                        <h6>Conclusão</h6>
+                        <p>
+                            "Ritmo e Resistência" é um filme emocionante e inspirador que mostra a força do hip hop no Tocantins. O documentário é um convite para conhecer a história e a cultura do movimento no estado, e para celebrar a voz dos artistas que fazem do hip hop um ritmo de resistência.
+                        </p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 06-->
+    <div class="modal fade" id="modal06" tabindex="-1" aria-labelledly="modal066" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal066">Natal Solidário 2024 - Morro da Água Fria, em Palmas - TO</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/06_natal_solidario/natal_solidario_01.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                    <p>
+                        No dia 22 de dezembro de 2024, o Morro da Água Fria, em Palmas, Tocantins, foi palco de um momento inesquecível de solidariedade e amor. O projeto social Natal Solidário, promovido pela Associação Hip Hop e a Comunidade em parceria com o Semeart, transformou sonhos em realidade ao entregar presentes para crianças da comunidade.
+                    </p>
+                    <p>
+                        A iniciativa começou de forma mágica: as crianças escreveram cartinhas para o Papai Noel, revelando seus desejos mais puros e sinceros. Essas cartinhas foram cuidadosamente recolhidas pelos organizadores do projeto, que se dedicaram a buscar apoio e doações para atender a cada pedido. Com o envolvimento dos grupos Pai Aço e os Filhos do Morro, RDV Crew e o Centro de Capoeira Carta de ABC - Repartir o Pão, a mobilização ganhou força e atraiu diversos colaboradores e doadores.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 07-->
+    <div class="modal fade" id="modal07" tabindex="-1" aria-labelledly="modal077" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal077">CINEMA ESCOLA PRATA</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/07_escola_prata/escola_prata_01.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                        <p>A Associação Brasileira de Hip Hop, em parceria com a comunidade local, proporcionou um dia de cinema inesquecível para os alunos da Escola Municipal Ercina Monteiro, localizada no assentamento Prata. A iniciativa teve como objetivo levar cultura e entretenimento para as crianças, muitas das quais não têm acesso frequente a esse tipo de atividade.</p>
+                        <p>O evento foi um sucesso, com a exibição de filmes infantis que encantaram os alunos. Além da sessão de cinema, foram oferecidos pipoca, criando um ambiente de festa e diversão. A ação da Associação Brasileira de Hip Hop e da comunidade demonstra o poder da união em prol da educação e do bem-estar das crianças.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 08-->
+    <div class="modal fade" id="modal08" tabindex="-1" aria-labelledly="modal088" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal088">APRESENTAÇÃO DE DOCUMENTÁRIO</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/08_apresentacao_documentario/apresentacao_documentario_01.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                        <p>A Escola Estadual Carmênia Matos Maia foi palco de uma apresentação especial do documentário "A Febre do Rádio". O trabalho, fruto da parceria entre a produtora Café Cinema e a Associação Hip Hop e a Comunidade, encantou os alunos com uma imersão na história do rádio e sua influência na cultura brasileira.</p>
+                        <p>O documentário, com roteiro do professor Wesley Rocha, explora a paixão pelo rádio e seu impacto na sociedade, desde os primórdios até os dias atuais. A apresentação na escola Carmênia Matos Maia proporcionou aos alunos a oportunidade de conhecer de perto essa história fascinante, além de estimular o interesse pela produção audiovisual e pela cultura local.</p>
+                        <p>A exibição do documentário foi um sucesso, com os alunos demonstrando grande interesse pelo tema e pela produção. A parceria entre a Café Cinema e Associação Hip Hop e a Comunidade reforça o compromisso de ambas as instituições com a produção de conteúdo cultural relevante e o acesso à cultura para a comunidade escolar.</p>
+
+                        <h6>Onde assistir</h6>
+                        <p>"FILME DOCUMENTÁRIO A FEBRE DO RÁDIO".</p>
+                        <p class="text-center">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/ikpSIUvocrE?si=8DrrHBhqe4KkLqB7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </p>
+                        <p class="text-center">
+                            <a class="link-opacity-100" href="https://www.youtube.com/watch?v=ikpSIUvocrE" target="_blank">FILME DOCUMENTÁRIO A FEBRE DO RÁDIO</a>
+                        </p>
+
+                        <h6>Ficha Técnica</h6>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><b>Título: </b>A FEBRE DO RÁDIO</li>
+                            <li class="list-group-item"><b>Direção Geral: </b>Miki Célio</li>
+                            <li class="list-group-item"><b>Produtor Executivo: </b>Wesley Rocha</li>
+                            <li class="list-group-item"><b>Diretores Auxiliares: </b>Elizangela Moreira, Wesley Rocha</li>
+                            <li class="list-group-item"><b>Diretores de Fotográfia: </b>Emily Vitória e Miki Célio</li>
+                            <li class="list-group-item"><b>Contra Regras: </b>Samuel Felipe e Marciana</li>
+                            <li class="list-group-item"><b>Ano de Lançamento: </b>2025</li>
+                        </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 09-->
+    <div class="modal fade" id="modal09" tabindex="-1" aria-labelledly="modal099" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal099">APRESENTAÇÃO NA ESCOLA FAMILIA AGRÍCOLA</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/09_apresentacao_efa/apresentacao_efa_01.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                        <p>O grupo de rap "Verbo", parte integrante da Associação Brasileira de Hip Hop e da comunidade local, realizou uma apresentação especial durante a semana da cultura na Escola Familia Agrícola, destinada aos alunos da instituição. A iniciativa visou promover a cultura hip hop e suas vertentes, como o rap, entre os jovens estudantes, proporcionando um momento de entretenimento e aprendizado.</p>
+                        <p>A apresentação contou com a participação dos integrantes do grupo "Verbo", que apresentaram suas músicas, abordando temas relevantes para o público jovem, como questões sociais, culturais e pessoais. </p>
+
+                        <div class="col-12">
+                            <img src="./img/card/09_apresentacao_efa/apresentacao_efa_02.png" class="img-fluid" alt="...">
+                        </div>
+
+                        <p>A ação do grupo "Verbo" e da Associação Brasileira de Hip Hop demonstra o compromisso em levar a cultura hip hop para diferentes espaços e públicos, como forma de promover a expressão artística, a conscientização social e o empoderamento dos jovens.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 010-->
+    <div class="modal fade" id="modal010" tabindex="-1" aria-labelledly="modal0100" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal0100">PALESTRA INSPIRADORA SOBRE CINEMA</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/10_elizangela_dantas/elizangela_dantas_01.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                        <h6>Elisangela Dantas Compartilha Conhecimento em Palestra Inspiradora</h6>
+                        <p>
+                            Aconteceu no dia 25 de agosto de 2025, na UFT Centro em Porto Nacional-TO, um evento de grande relevância para a formação e aprendizado da comunidade local: a palestra da especialista Elisangela Dantas.
+                        </p>
+                        <p>
+                            A iniciativa foi promovida pela Associação Brasileira de Hip Hop e a Comunidade, em parceria com a Café Cinema Produtora, com o objetivo de oferecer um momento de enriquecimento e aprofundamento de conhecimento para seus membros e convidados.
+                        </p>
+                        <h6>Quem é Elisangela Dantas?</h6>
+                        <p>
+                            A convidada Elisangela Dantas possui uma trajetória profissional notável e diversificada, especialmente na área audiovisual e cultural. Sua expertise a torna uma referência para discussões sobre cinema, educação e cultura no Tocantins.
+                        </p>
+                        <p>
+                            Profissionalmente, ela atua como Técnica Audiovisual, desenvolvendo atividades de programação, captação de conteúdos e exibição de filmes.
+                        </p>
+                        <p>
+                            É a coordenadora do projeto "Cine Escola" da Fundação Cultural de Palmas, uma importante iniciativa de formação focada no público estudantil para desenvolver a relação entre o Cinema e a Educação, buscando integrar o audiovisual ao processo de ensino-aprendizagem em sala de aula. Além disso, coordena o Festival de Cinema Estudantil de Palmas - Você na Tela, realizado pela Fundação Cultural de Palmas em parceria com a Secretaria Municipal de Educação.
+                        </p>
+                        <p>
+                            Com formação acadêmica sólida, Elisangela é Graduada em Filosofia pela Universidade Federal do Tocantins (UFT). Ela também contribui ativamente com o setor cultural, fazendo parte do grupo gestor do Núcleo de Produção Digital Isabel Auler (NPD - UFT) e da Associação Brasileira de Autores Roteiristas (ABRA).
+                        </p>
+                        <p>
+                            Reconhecida por seu olhar apurado, atua como Curadora e Crítica de Cinema, realizando curadorias para diversas Mostras e Festivais na Fundação Cultural de Palmas/TO e outras instituições, e é a responsável pela curadoria da Plataforma Curta Palmas ([www.curtapalmas.com] (https://www.curtapalmas.com)), um espaço essencial para a difusão de conteúdos culturais.
+                        </p>
+                        <p>
+                            O evento proporcionou uma troca valiosa de experiências e insights, reforçando o compromisso da Associação Brasileira de Hip Hop e a Comunidade e da Café Cinema Produtora com a capacitação e o desenvolvimento cultural de todos os envolvidos.
+                        </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 011-->
+    <div class="modal fade" id="modal_011" tabindex="-1" aria-labelledly="modal0110" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal0110">AULAS DE BALÉ PARA ADULTOS</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/11_aulas_bale/bale_adulto_01.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                        <p>É com grande entusiasmo que a Associação Brasileira de Hip Hop e a Comunidade, em parceria com a comunidade local, apresenta um projeto inovador e inspirador: aulas de balé para adultos. Sob a orientação da talentosa professora Emily Vitória, este projeto visa proporcionar uma experiência única.</p>
+
+                        <h6>Objetivos do Projeto:</h6>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><b>Inclusão e Diversidade: </b>Criar um espaço acolhedor onde adultos de todas as idades e níveis de experiência possam explorar a beleza e os benefícios do balé.</li>
+                            <li class="list-group-item"><b>Bem-Estar Físico e Mental:  </b>Promover a saúde física através do exercício, flexibilidade e postura, além de estimular o bem-estar mental e a expressão artística.</li>
+                            <li class="list-group-item"><b>Comunidade e Conexão:  </b>Fortalecer os laços comunitários, proporcionando um ambiente de apoio e camaradagem onde os participantes possam se conectar e compartilhar paixões.</li>
+                            <li class="list-group-item"><b>Expressão Artística:  </b>Permitir que os participantes descubram e desenvolvam sua criatividade e expressão pessoal através da dança.</li>
+                        </ul>
+
+                        <h6>A Professora:</h6>
+                        <p>Emily Vitória é uma professora de balé experiente e apaixonada, com um histórico de inspirar alunos de todas as idades. Sua abordagem de ensino é centrada no aluno, com foco em técnica, musicalidade e expressão artística. Ela está comprometida em criar um ambiente de aprendizado positivo e encorajador, onde cada participante possa alcançar seu potencial máximo.</p>
+
+                        <h6>O Balé para Adultos:</h6>
+                        <p>As aulas de balé para adultos oferecem uma oportunidade única para:</p>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Redescobrir a paixão pela dança.</li>
+                            <li class="list-group-item">Melhorar a postura, flexibilidade e força.</li>
+                            <li class="list-group-item">Aprender novas habilidades e técnicas.</li>
+                            <li class="list-group-item">Conectar-se com outras pessoas que compartilham interesses semelhantes.</li>
+                            <li class="list-group-item">Expressar-se artisticamente de uma forma nova e emocionante.</li>
+                        </ul>
+
+                        <p>Acreditamos que a dança é uma linguagem universal que pode unir pessoas de todas as origens. Este projeto é um testemunho do nosso compromisso em tornar a dança acessível a todos e em celebrar a diversidade e a criatividade da nossa comunidade.</p>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 012-->
+    <div class="modal fade" id="modal012" tabindex="-1" aria-labelledly="modal0120" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal0120">OFICINA NA COMUNIDADE DE CINEMA E GRAFITE</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/12_oficina_comunidade/oficina_comunidade_2.png" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/12_oficina_comunidade/oficina_comunidade_4.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                    <p>
+                        H2C levam oficina de grafite e e de cinema para os moradores do Parque Liberdade. A Associação Brasileira de Hip Hop e a Comunidade, realizou uma oficina de Grafite e de Cinema onde ensinam jovens as técnicas para que eles criem seus próprios trabalhos. As atividades teve o apoio de Miki Célio e Emily Vitória no grafite e de Oidê Carvalho e Sofia para a oficina de Cinema, e na equipe de organização contou com a Associação de Capoeira.Isso se torma importante para a comunidade por que mostra o talento que tem em crianças e adolescentes; que acreditam em uma vida melhor.
+                    </p>
+                    <div class="row justify-content-center">
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/12_oficina_comunidade/oficina_comunidade_3.png" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/12_oficina_comunidade/oficina_comunidade.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 013-->
+    <div class="modal fade" id="modal013" tabindex="-1" aria-labelledly="modal0130" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal0100">DECLARAÇÃO DE APOIO A CAPOEIRA PELA H2C</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12">
+                            <img src="./img/card/13_h2c_capoeira/h2c_capoeira_1.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                        <h6>Declaração de Apoio à Capoeira pela Associação Brasileira de Hip Hop e Comunidade</h6>
+                        <p>
+                            A Associação Brasileira de Hip Hop e a comunidade (H2C)expressam seu apoio incondicional à capoeira, uma manifestação cultural afro-brasileira de valor inestimável. Reconhecemos a capoeira como um patrimônio imaterial da humanidade, que transcende a luta e a dança, representando resistência, liberdade e ancestralidade.
+                        </p>
+                        <h6>Valores Compartilhados:</h6>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><b>Resistência e Identidade: </b>Assim como o hip hop, a capoeira nasceu da luta por direitos e reconhecimento, representando a força e a identidade do povo negro.</li>
+                            <li class="list-group-item"><b>Expressão Cultural: </b>Ambas as manifestações são formas de expressão artística que promovem a cultura, a história e a identidade afro-brasileira.</li>
+                            <li class="list-group-item"><b>Comunidade e Inclusão: </b>A capoeira e o hip hop são espaços de união e inclusão, que acolhem e transformam vidas, principalmente nas periferias.</li>
+                            <li class="list-group-item"><b>Educação e Transformação Social: </b>Acreditamos no poder da capoeira como ferramenta de educação, desenvolvimento social e promoção da paz.</li>
+                        </ul>
+                        <h6>Apoio da H2C e da Comunidade:</h6>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Promoveremos o diálogo e a parceria entre a capoeira e o hip hop, buscando fortalecer ambas as manifestações.</li>
+                            <li class="list-group-item">Apoiaremos iniciativas que valorizem e difundam a capoeira, como projetos sociais, eventos culturais e atividades educativas.</li>
+                            <li class="list-group-item">Defendemos o respeito e a valorização dos mestres e praticantes de capoeira, reconhecendo seu papel fundamental na preservação dessa arte.</li>
+                            <li class="list-group-item">Incentivaremos a participação da comunidade em rodas de capoeira e eventos relacionados, promovendo a integração e o intercâmbio cultural.</li>
+                        </ul>
+                        <h6>Juntos, pela Cultura Afro-Brasileira:</h6>
+                        <p>
+                            Acreditamos que a união entre a capoeira e o hip hop fortalece a cultura afro-brasileira e contribui para a construção de uma sociedade mais justa e igualitária.
+                        </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 014-->
+    <div class="modal fade" id="modal014" tabindex="-1" aria-labelledly="modal0140" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal0120">PALESTRA NA ESCOLA CARMÊNIA MATOS MAIA</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/14_palestra_escola_carmenia/palestra_escola_carmenia_01.png" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/14_palestra_escola_carmenia/palestra_escola_carmenia_02.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                    <p>
+                        A Escola Estadual Carmênia Matos Maia possui muitos objetivos: No entanto, a escola não pode se abster de levar para o aluno outros tipos de conhecimentos que não se encontram nos parâmetros escolares ou nas grades curriculares.
+                    </p>
+                    <P>
+                        Estamos nos referindo aos conhecimentos de uma cultura. Nesse sentido, a escola pode abrir suas portas para os alunos entender de fato o que é o Hip Hop.
+                    </P>
+                    <p>
+                        Para isso integrantes da Associação Brasileira de Hip Hop e a Comunidade (H2C) apresenta ao alunos através da Cultura ensinamentos:
+                    </p>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">Responsabilidade</li>
+                        <li class="list-group-item">Respeito</li>
+                        <li class="list-group-item">O que o crime pode levar</li>
+                        <li class="list-group-item">Importância de uma cultura em um âmbito familiar</li>
+                    </ul>
+                    <p>
+                        Atualmente a associação promove uma série de trabalhos dessa natureza, possuem departamentos exclusivos para esse tipo de público. Integrações como essas podem alcançar objetivos satisfatórios, além de desenvolver a sociabilidade e o interesse acerca de determinados temas.
+                    </p>
+
+                    <div class="row justify-content-center">
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/14_palestra_escola_carmenia/palestra_escola_carmenia_03.png" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/14_palestra_escola_carmenia/palestra_escola_carmenia_04.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL 015-->
+    <div class="modal fade" id="modal015" tabindex="-1" aria-labelledly="modal0150" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal0120">PALESTRA NA EMPRESA GRANOL</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/15_palestra_granol/palestra_granol_01.png" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/15_palestra_granol/palestra_granol_02.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                    <p>
+                        Associação Hip Hop e a Comunidade palestrou aos funcionários da empresa Granol, levando o conhecimento como surgiu a cultura hip hop. Foi realizado a primeira palestra sobre a história da cultura hip hop promovida pela Associação brasileira de hip hop e a comunidade (H2C), a convite da empresa Granol.
+                    </p>
+                    <P>
+                        A palestra, gratuita foi voltada para os colaboradores, na própria empresa. O tema foi escolhido pelo colaborador conhecido como DJ, e contou com a participação do grupo de rap Verbo (Emily Vitória, Samuel Felipe e DJ Talles Daniel), o palestrante Miki Célio levou a informação sobre a cultura hip hop desde o inicio até os dias de hoje.
+                    </P>
+                    <p>
+                        O objetivo é fazer com que chegue aos conhecimentos de todos a importância de valorizar as raízes cultura independente de segmentos.
+                    </p>
+                    
+                    <div class="row justify-content-center">
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/15_palestra_granol/palestra_granol_03.png" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                            <img src="./img/card/15_palestra_granol/palestra_granol_04.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--H2C-->
+    <div class="container">
+        <div class="row">
+            <div class="col text-center my-2">
+                <h1 class="display" id="ch_cafe_cimena">CAFÉ CINEMA</h1>
+                <p>Associação Brasileira de Hip Hop e a Comunidade</p>
+            </div>
+        </div>
+
+        <!--CAFE CINEMA-->
+        <div class="row">
+            <div class="col-12">
+                <ul class="nav nav-pills mb-03 justify-content-center" id="pills-tab" role="tablist">
+                    <!--Nav 01-->
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="navPills-01" data-bs-toggle="pill" data-bs-target="#pills-01" type="button" role="tab" aria-controls="pills-01" aria-selected="true">Café Cinema</button>
+                    </li>
+                    <!--Nav 02-->
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="nav-Pills-02" data-bs-toggle="pill" data-bs-target="#pills-02" type="button" role="tab" aria-controls="pills-02" aria-selected="false">Filmes Produzidos</button>
+                    </li>
+                </ul>
+                
+                <div class="tab-content" id="pills-tabContent">
+                    <!--TAB 01-->
+                    <div class="tab-pane fade show active" id="pills-01" role="tabpanel" aria-labelledby="navPills-01" tabindex="0">
+                        <div class="row">
+                            <h4>Café Cinema</h4>
+                            <div class="col-sm-6 col-md-4">
+                                <img src="./img/scrollspy/cafe_cinema.png" alt="" class="img-fluid" width="300" height="300">
+                            </div>
+                            <div class="col-sm-6 col-md-8">
+                                <p>
+                                    Uma produtora 100% Tocantinense, que produz Curta-metragens, Filmes e Documentários. Temos o objetivo de concientizar e homenagear pessoas em nossas produções. Levando a arte do cinema para as pessoas, mostrando e ensinando o funcionamento dos trabalhos que ocorrem por trás das câmeras.
+                                </p>
+                                <p>
+                                    A produtora Café Cinema se dedica à criação de curtas-metragens que exploram a realidade da vida de uma forma única. Sua iniciativa se destaca por envolver pessoas da própria comunidade na produção, muitas delas sem experiência prévia com o audiovisual.
+                                </p>
+                                <p>
+                                    Essa abordagem não apenas traz uma autenticidade inigualável às histórias contadas, mas também revela e promove novos talentos que de outra forma poderiam permanecer invisíveis. O grupo acredita no poder do cinema como ferramenta de transformação e expressão, oferecendo a oportunidade para que as vozes da comunidade sejam ouvidas e suas histórias, valorizadas. O resultado são filmes que ressoam com a vida real, feitos por quem a vive. 
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--TAB 02-->
+                    <div class="tab-pane fade show acive" id="pills-02" role="tabpanel" aria-labelledby="navPills-02" tabindex="0">
+                        <div class="row">
+                            <h4>Ultimos Lançamentos</h4>
+                            <div class="col-sm-6 col-md-4 text-center">
+                                <iframe width="400" height="300" src="https://www.youtube.com/embed/NkvZ7ZT6E5E?si=ftFF-xMiGjLS8igz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                            <div class="col-sm-6 col-md-4 text-center">
+                                <iframe width="400" height="300" src="https://www.youtube.com/embed/0EtWBTUt29A?si=0Ehy81-SivOrecga" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                            <div class="col-sm-6 col-md-4 text-center">
+                                <iframe width="400" height="300" src="https://www.youtube.com/embed/ssY7jezSSyA?si=ovE7eXbm8a2LT5YD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            </div>
+                        </div>
+                    </div>
+                    <!--TAB 03 CASO FOR CRIAR-->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--NOSSA HISTORIA-->
+    <div class="container">
+        <div class="row">
+            <div class="col text-center my-2">
+                <h1 class="display">Associação Brasileira de Hip Hop e a Comunidade</h1>
+                <p>Associação Brasileira de Hip Hop e a Comunidade</p>
+            </div>
+        </div>
+
+        <!--RODAPÉ-->
+        <div class="row">
+            <div class="col-12 mb-3"><hr></div>
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <h3>H2C</h3>
+                <p>Uma associação civil de caráter organizacional, assistencial, desportiva, Hip Hop, social, educacional, Pedagógico, Cinema, Cultural, Recreativa sem fins lucrativos, políticos ou partidários.</p>
+            </div>
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <h3>Menu</h3>
+                <div class="list-group text-center">
+                    <a href="#ch_projetos_realizados" class="list-group-item list-group-item-action list-group-item-primary">Projetos Realizados</a>
+                    <a href="#ch_cafe_cimena" class="list-group-item list-group-item-action list-group-item-primary">Café Cinema</a>
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-primary" data-bs-toggle="modal" data-bs-target="#modal_sobre_nos">Sobre Nós</a>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-4 mb-3 mb-sm-1">
+                <h3>Social</h3>
+                <div class="list-group text-center">
+                    <a href="#" class="list-group-item list-group-item-action list-group-item-info"><i class="bi bi-facebook"></i> Facebook</a>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank" class="list-group-item list-group-item-action list-group-item-warning"><i class="bi bi-instagram"></i> Instagram</a>
+                    <a href="https://www.youtube.com/@Caf%C3%A9CinemaProdutora" target="_blank" class="list-group-item list-group-item-action list-group-item-danger"><i class="bi bi-youtube"></i> YouTube</a>
+                </div>
+            </div>
+            <div class="col-12 mt-5">
+                <blockquote class="blockquote text-center">
+                    <p class="mb-2">O sucesso não é garantido, mas o fracasso é certo se você não estiver emocionalmente envolvido em seu trabalho.</p>
+                    <footer class="blockquote-footer">Biz Stone <cite title="Titulo">Fundador do Twtter</cite></footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+
+    <!--MODAL SOBRE NOS-->
+    <div class="modal fade" id="modal_sobre_nos" tabindex="-1" aria-labelledly="modal_sobre_nos_2" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="modal_sobre_nos_2">SOBRE NOS</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row justify-content-center">
+                        <div class="col-12 text-center">
+                            <img src="./img/logo-fundo.png" class="img-fluid" alt="...">
+                        </div>
+                    </div>
+                    <p>
+                        A associação é uma entidade civil de caráter organizacional, assistencial, desportivo, Hip Hop, social, educacional, pedagógico, habitacional,Meio ambiente,Saúde,Nutrição,Artesanato,Agricultura, teatral, audiovisual, cinematográfico, cultural e recreativo, sem fins lucrativos, políticos ou partidários, de duração indeterminada, fundada em 02 de março de 2022 na Região Central do Tocantins. 
+                    </p>
+                    <p>
+                        A associação possui forma e natureza jurídica próprias e tem como finalidade a proteção, promoção, defesa e atendimento dos serviços de acordo com a Tipificação Nacional de Serviços Socioassistenciais. De forma continuada, permanente e planejada, presta serviços e executa programas e projetos especialmente voltados para a defesa ou atendimento de crianças, adolescentes,mulheres,pessoas idosas,promoção da igualdade racial,capacitação de profissionais e geração de renda, obedecendo aos princípios da livre organização previstos no Art. 8º da Constituição Federal Brasileira.
+                    </p>
+                    <p>
+                        A extensão de limite da área de atuação territorial da Associação Brasileira de Hip Hop e a Comunidade compreende preferencialmente a Região Metropolitana de Porto Nacional, porém não excluindo demais municípios e estados brasileiros.
+                    </p>
+                    <p>
+                        Constituem objetivos da Associação Brasileira de Hip Hop e a Comunidade:
+                    </p>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item"><b>I -</b> Despertar o espírito de solidariedade entre os associados;</li>
+                        <li class="list-group-item"><b>II -</b> Realizar e apoiar trabalhos sociais de preferência nas comunidades periféricas;</li>
+                        <li class="list-group-item"><b>III -</b> Promover a realização de seminários, debates, encontros e eventos de interesse geral assistencial, desportivo, Hip Hop, social, educacional, pedagógico, habitacional,Meio ambiente,Saúde,Nutrição,Artesanato,Agricultura, teatral, audiovisual, cinematográfico, cultural e recreativo;</li>
+                        <li class="list-group-item"><b>IV -</b> Lutar pela profissionalização de todos os segmentos conforme o Art. 2º do estatuto;</li>
+                        <li class="list-group-item"><b>V -</b> Exigir do poder público a execução de políticas públicas participativas, direcionadas ao assistencial, desportivo, Hip Hop, social, educacional, pedagógico, habitacional,Meio ambiente,Saúde,Nutrição,Artesanato,Agricultura, teatral, audiovisual, cinematográfico, cultural e recreativo;</li>
+                        <li class="list-group-item"><b>VI -</b> Representar o Movimento Cultural, assistencial, desportivo, Hip Hop, social, educacional, pedagógico, habitacional,Meio ambiente,Saúde,Nutrição,Artesanato,Agricultura, teatral, audiovisual, cinematográfico, cultural e recreativo em todo território nacional junto a órgâos públicos e privados;</li>
+                        <li class="list-group-item"><b>VII -</b> Denunciar e combater qualquer tipo de procedimento antiético e imoral cometido contra o Movimento Cultural, assistencial, desportivo, Hip Hop, social, educacional, pedagógico, habitacional,Meio ambiente,Saúde,Nutrição,Artesanato,Agricultura, teatral, audiovisual, cinematográfico, cultural e recreativo por todo o Brasil;</li>
+                        <li class="list-group-item"><b>VIII -</b> Congregar os membros, simpatizantes e colaboradores do Movimento Cultural, assistencial, desportivo, Hip Hop, social, educacional, pedagógico, habitacional,Meio ambiente,Saúde,Nutrição,Artesanato,Agricultura, teatral, audiovisual, cinematográfico, cultural e recreativo, defendendo seus direitos e interesses, do ponto de vista cultural, artístico, político e social;</li>
+                        <li class="list-group-item"><b>IV -</b> Manter íntercâmbio sociocultural com entidades congêneres do país e do exterior;</li>
+                        <li class="list-group-item"><b>X -</b> Contribuir, através da Cultura Hip Hop, com a transformação da sociedade através de ações baseadas na solidariedade, no trabalho coletivo, no humanismo e na democracia participativa;</li>
+                        <li class="list-group-item"><b>XI -</b> Exercer todos os Movimentos Culturais, Esporte, Cinema, Teatro, Dança, e os quatro elementos do Hip Hop: MC B.boy, Grafiteiro, DJ e a responsabilidade social e compromisso político com os interesses do povo da periferia;</li>
+                        <li class="list-group-item"><b>XII -</b> Praticar a cultura da paz, solidariedade, o amor e a não violência;</li>
+                        <li class="list-group-item"><b>XIII -</b> Lutar contra quaisquer tipos de discriminação religiosa, étnica, sexual, gênero e classe social;</li>
+                        <li class="list-group-item"><b>IX -</b> Valorizar o mercado cultural autossustentável promovido pelo Hip Hop, Esporte, Cinema e outros;</li>
+                        <li class="list-group-item"><b>XV -</b> Apoiar a luta de outros movimentos sociais que buscam a transformação social;</li>
+                        <li class="list-group-item"><b>XVI -</b> Incentivar a multiculturalidade entre os elementos artísticos da Cultura Hip com a cultura popular regional.</li>
+                    </ul>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="https://www.instagram.com/hiphopeacomunidade/" target="_blank"><button class="btn btn-primary">Curta no Instagram</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+    
+    
+    
+    
+    <!--<script src="node_modules/jquery/dist/jquery.js"></script>-->
+    <script src="node_modules/popper.js/dist/umd/popper.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.js"></script>
+</body>
+</html>
